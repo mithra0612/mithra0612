@@ -86,43 +86,15 @@
   </a>
 </p>
 <div align="left">
-<h2>GitHub Stats</h2>
-<div align="center">
-<img src="https://raw.githubusercontent.com/mithra0612/mithra0612/main/pacman-contributions.svg"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mithra0612&theme=highcontrast&hide_border=true" height="150" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mithra0612&theme=tokyo-night&hide_border=true" height=150/>
-</div>
-</div>
 
-<div align="left">
-  <h2>LeetCode Stats</h2>
-  <table>
-    <tr>
-      <td>
-        <img 
-          src="https://leetcard.jacoblin.cool/mithra_612?theme=dark&font=Graduate&ext=contest"
-          height="220"
-          width="320"
-        />
-      </td>
-      <td>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="50" width="50"/></a><br>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/2024-100-new.gif" height="50" width="50"/></a><br>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/others/2550.gif" height="50" width="50"/></a><br>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/others/25100.gif" height="50" width="50"/></a><br>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/others/200.gif" height="50" width="50"/></a><br>
-        <a href="https://leetcode.com/u/mithra_612/" target="_blank"><img src="https://assets.leetcode.com/static_assets/marketing/365_new.gif" height="50" width="50"/></a>
-      </td>
-    </tr>
-  </table>
-</div>
+
 <h2>Achievements</h2>
 
-- 🏆 **Smart India Hackathon 2024** — Finalist (AICTE)  
-- 🥇 **Hack’IT 25** — Winner, Anna University CEG  
-- 💡 **Nexathon ’25** — Best Business Pitch Award  
-- 🚀 **TNWISE 2025** — Finalist
+- 🏆 **Smart India Hackathon 2024** - Finalist (AICTE)  
+- 🥇 **Hack’IT 25** - Winner, Anna University CEG  
+- 💡 **Nexathon ’25** - Best Business Pitch Award  
+- 🚀 **TNWISE 2025** - Finalist
 <h2>Socials</h2>
 
 <p align="left">
